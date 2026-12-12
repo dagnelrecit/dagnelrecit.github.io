@@ -9,9 +9,9 @@
 /* Les applications ont déménagé sur ecolenum.ca. On garde le chemin, les paramètres et le jeton du hub (#hub=…). */
 (function () {
   var APPLIS = {
-    'hub-eleves': 'hub', 'calcul1': 'calcul1', 'proportio': 'proportio', 'algebre-sec-2': 'algebre',
+    'hub-eleves': 'secondaire', 'calcul1': 'calcul1', 'proportio': 'proportio', 'algebre-sec-2': 'algebre',
     'plume-francais': 'plume', 'irregularverbs': 'verbes', 'geometrie-sec2': 'geometrie',
-    'portail-primaire': 'portail', 'calculo': 'calculo'
+    'portail-primaire': 'primaire', 'calculo': 'calculo'
   };
   var morceaux = location.pathname.split('/');
   var appli = APPLIS[morceaux[1]];
@@ -24,8 +24,8 @@
 <h1>Les applications ont déménagé</h1>
 <p>Elles sont maintenant sur <strong>ecolenum.ca</strong> :</p>
 <ul>
-<li>Secondaire : <a href="https://hub.ecolenum.ca/">hub.ecolenum.ca</a></li>
-<li>Primaire : <a href="https://portail.ecolenum.ca/">portail.ecolenum.ca</a></li>
+<li>Secondaire : <a href="https://secondaire.ecolenum.ca/">secondaire.ecolenum.ca</a></li>
+<li>Primaire : <a href="https://primaire.ecolenum.ca/">primaire.ecolenum.ca</a></li>
 </ul>
 </body>
 </html>
