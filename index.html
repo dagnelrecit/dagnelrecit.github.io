@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Nouvelle adresse : ecolenum.ca</title>
+<script>
+/* Les applications ont déménagé sur ecolenum.ca. On garde le chemin, les paramètres et le jeton du hub (#hub=…). */
+(function () {
+  var APPLIS = {
+    'hub-eleves': 'hub', 'calcul1': 'calcul1', 'proportio': 'proportio', 'algebre-sec-2': 'algebre',
+    'plume-francais': 'plume', 'irregularverbs': 'verbes', 'geometrie-sec2': 'geometrie',
+    'portail-primaire': 'portail', 'calculo': 'calculo'
+  };
+  var morceaux = location.pathname.split('/');
+  var appli = APPLIS[morceaux[1]];
+  if (appli) location.replace('https://' + appli + '.ecolenum.ca/' + morceaux.slice(2).join('/') + location.search + location.hash);
+})();
+</script>
+<style>body{font-family:system-ui,sans-serif;max-width:36rem;margin:4rem auto;padding:0 1rem;line-height:1.5}a{color:#1d4ed8}</style>
+</head>
+<body>
+<h1>Les applications ont déménagé</h1>
+<p>Elles sont maintenant sur <strong>ecolenum.ca</strong> :</p>
+<ul>
+<li>Secondaire : <a href="https://hub.ecolenum.ca/">hub.ecolenum.ca</a></li>
+<li>Primaire : <a href="https://portail.ecolenum.ca/">portail.ecolenum.ca</a></li>
+</ul>
+</body>
+</html>
